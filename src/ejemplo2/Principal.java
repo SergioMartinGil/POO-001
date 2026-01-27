@@ -8,7 +8,7 @@ package ejemplo2;
 public class Principal {
     public static void main(String[] args) {
         Empresa e = new Empresa("Zara Home");
-        Programador p1 = new Programador(5,"Jose",1200.0);
+        Programador p1 = new Programador(5,"Jose",1500.0);
         Analista a1 = new Analista(3, "Maria", 1800.0);
         
         // No quiero construir Empleado => clase abstracta
